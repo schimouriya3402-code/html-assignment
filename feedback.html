@@ -1,56 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Feedback Form</title>
-    <style>
-        body { font-family: sans-serif; margin: 20px; }
-        .form-group { margin-bottom: 15px; }
-        label { display: block; margin-bottom: 5px; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Form</title>
 </head>
 <body>
+  <header>
     <h1>Feedback Form</h1>
+    <nav aria-label="Primary Navigation">
+      <a href="index.html">Home</a> |
+      <a href="about.html">About</a> |
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main>
     <form action="#" method="post">
-        <div class="form-group">
-            <label for="name">Full Name:</label>
-            <input type="text" id="name" name="name" required minlength="3" placeholder="Enter your full name">
-        </div>
-        <div class="form-group">
-            <label for="email">Email Address:</label>
-            <input type="email" id="email" name="email" required placeholder="example@mail.com">
+      <fieldset>
+        <legend>Basic Information</legend>
+
+        <div>
+          <label for="full-name">Full Name</label><br>
+          <input
+            type="text"
+            id="full-name"
+            name="full_name"
+            placeholder="Enter your full name"
+            minlength="2"
+            maxlength="100"
+            required
+          >
         </div>
 
-        <div class="form-group">
-            <label>Rating:</label>
-            <input type="radio" id="vs" name="rating" value="vs"> <label style="display:inline;" for="vs">Very Satisfied</label><br>
-            <input type="radio" id="s" name="rating" value="s"> <label style="display:inline;" for="s">Satisfied</label><br>
-            <input type="radio" id="n" name="rating" value="n"> <label style="display:inline;" for="n">Neutral</label><br>
-            <input type="radio" id="u" name="rating" value="u"> <label style="display:inline;" for="u">Unsatisfied</label>
+        <br>
+
+        <div>
+          <label for="email-address">Email Address</label><br>
+          <input
+            type="email"
+            id="email-address"
+            name="email_address"
+            placeholder="name@example.com"
+            maxlength="150"
+            required
+          >
+        </div>
+      </fieldset>
+
+      <br>
+
+      <fieldset>
+        <legend>Rating Section</legend>
+
+        <div>
+          <input type="radio" id="rating-very-satisfied" name="rating" value="Very Satisfied" required>
+          <label for="rating-very-satisfied">Very Satisfied</label>
         </div>
 
-        <div class="form-group">
-            <label>Interests:</label>
-            <input type="checkbox" id="wd" name="interest" value="wd"> <label style="display:inline;" for="wd">Web Development</label><br>
-            <input type="checkbox" id="md" name="interest" value="md"> <label style="display:inline;" for="md">Mobile Development</label><br>
-            <input type="checkbox" id="ai" name="interest" value="ai"> <label style="display:inline;" for="ai">AI & Machine Learning</label>
+        <div>
+          <input type="radio" id="rating-satisfied" name="rating" value="Satisfied">
+          <label for="rating-satisfied">Satisfied</label>
         </div>
 
-        <div class="form-group">
-            <label for="country">Country:</label>
-            <select id="country" name="country">
-                <option value="usa">USA</option>
-                <option value="nepal">Nepal</option>
-                <option value="canada">Canada</option>
-            </select>
+        <div>
+          <input type="radio" id="rating-neutral" name="rating" value="Neutral">
+          <label for="rating-neutral">Neutral</label>
         </div>
 
-        <div class="form-group">
-            <label for="feedback">Write your feedback here:</label>
-            <textarea id="feedback" name="feedback" rows="4" cols="50" required maxlength="500"></textarea>
+        <div>
+          <input type="radio" id="rating-unsatisfied" name="rating" value="Unsatisfied">
+          <label for="rating-unsatisfied">Unsatisfied</label>
+        </div>
+      </fieldset>
+
+      <br>
+
+      <fieldset>
+        <legend>Interests Section</legend>
+
+        <div>
+          <input type="checkbox" id="interest-web-dev" name="interests" value="Web Development">
+          <label for="interest-web-dev">Web Development</label>
         </div>
 
+        <div>
+          <input type="checkbox" id="interest-mobile-dev" name="interests" value="Mobile Development">
+          <label for="interest-mobile-dev">Mobile Development</label>
+        </div>
+
+        <div>
+          <input type="checkbox" id="interest-ai-ml" name="interests" value="AI &amp; Machine Learning">
+          <label for="interest-ai-ml">AI &amp; Machine Learning</label>
+        </div>
+      </fieldset>
+
+      <br>
+
+      <div>
+        <label for="country">Country</label><br>
+        <select id="country" name="country" required>
+          <option value="">Select a country</option>
+          <option value="Nepal">Nepal</option>
+          <option value="United States">United States</option>
+          <option value="United Kingdom">United Kingdom</option>
+          <option value="Japan">Japan</option>
+          <option value="Canada">Canada</option>
+        </select>
+      </div>
+
+      <br>
+
+      <div>
+        <label for="feedback-message">Write your feedback here</label><br>
+        <textarea
+          id="feedback-message"
+          name="feedback_message"
+          rows="5"
+          cols="45"
+          placeholder="Write your feedback here"
+          minlength="10"
+          maxlength="1000"
+          required
+        ></textarea>
+      </div>
+
+      <br>
+
+      <div>
         <button type="submit">Submit</button>
+      </div>
     </form>
+  </main>
+
+  <footer>
+    <p><a href="index.html">Home</a></p>
+  </footer>
 </body>
 </html>

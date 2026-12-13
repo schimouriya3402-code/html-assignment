@@ -1,27 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Welcome to My First Webpage</title>
-    <style>
-        body {font-family: Arial, sans-serif; margin: 20px;}
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to My First Webpage</title>
 </head>
 <body>
+  <header>
     <h1>Welcome to My First Webpage</h1>
-    <p>Hello! My name is <strong>Shree Krishna</strong> and I am excited to share my first web page with you.</p>
-    <h2>My Hobbies</h2>
-    <ol>
-        <li>Reading</li>
+    <nav aria-label="Primary Navigation">
+      <a href="index.html">Home</a> |
+      <a href="about.html">About</a> |
+      <a href="feedback.html">Feedback</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Introduction</h2>
+      <p>
+        Hello! My name is Shree Krishna Chimouriya, and this is my multi-page HTML assignment
+        where I practice structuring web pages, creating navigation links, and building validated forms.
+      </p>
+    </section>
+
+    <section>
+      <h2>Three Hobbies</h2>
+      <ol>
+        <li>Video editing and cinematography</li>
         <li>Photography</li>
-        <li>Coding</li>
-    </ol>
-    <h2>My Favorite Foods</h2>
-    <ul>
-        <li>Pizza</li>
-        <li>Sushi</li>
-        <li>Chocolate</li>
-    </ul>
-    <p>Feel free to explore <em>more</em> about me on the <a href="about.html">About Me</a> page.</p>
+        <li>Learning cybersecurity and web development</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Three Favorite Foods</h2>
+      <ul>
+        <li>Momo</li>
+        <li>Chicken curry</li>
+        <li>Dal bhat</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Formatting Notes</h2>
+      <p>
+        Writing clean markup requires <strong>attention to detail</strong>,
+        <em>consistent practice</em>, and <u>testing every link and input</u> in the browser.
+      </p>
+    </section>
+
+    <section>
+      <h2>More Information</h2>
+      <p>
+        Learn more about me on the <a href="about.html">About Page</a> or share your thoughts on the
+        <a href="feedback.html">Feedback Form</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 HTML Assignment</p>
+  </footer>
 </body>
 </html>
