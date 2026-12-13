@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback Form</title>
+    <style>
+        body { font-family: sans-serif; margin: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Feedback Form</h1>
+    <form action="#" method="post">
+        <div class="form-group">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required minlength="3" placeholder="Enter your full name">
+        </div>
+        <div class="form-group">
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required placeholder="example@mail.com">
+        </div>
+
+        <div class="form-group">
+            <label>Rating:</label>
+            <input type="radio" id="vs" name="rating" value="vs"> <label style="display:inline;" for="vs">Very Satisfied</label><br>
+            <input type="radio" id="s" name="rating" value="s"> <label style="display:inline;" for="s">Satisfied</label><br>
+            <input type="radio" id="n" name="rating" value="n"> <label style="display:inline;" for="n">Neutral</label><br>
+            <input type="radio" id="u" name="rating" value="u"> <label style="display:inline;" for="u">Unsatisfied</label>
+        </div>
+
+        <div class="form-group">
+            <label>Interests:</label>
+            <input type="checkbox" id="wd" name="interest" value="wd"> <label style="display:inline;" for="wd">Web Development</label><br>
+            <input type="checkbox" id="md" name="interest" value="md"> <label style="display:inline;" for="md">Mobile Development</label><br>
+            <input type="checkbox" id="ai" name="interest" value="ai"> <label style="display:inline;" for="ai">AI & Machine Learning</label>
+        </div>
+
+        <div class="form-group">
+            <label for="country">Country:</label>
+            <select id="country" name="country">
+                <option value="usa">USA</option>
+                <option value="nepal">Nepal</option>
+                <option value="canada">Canada</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="feedback">Write your feedback here:</label>
+            <textarea id="feedback" name="feedback" rows="4" cols="50" required maxlength="500"></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
